@@ -1,0 +1,37 @@
+/* Gaya khusus untuk dropdown select */
+.form-select {
+    background-color: rgba(30, 30, 46, 0.8) !important;
+    color: rgba(255, 255, 255, 0.8) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    padding: 12px 15px !important;
+    border-radius: 8px !important;
+    transition: all 0.3s ease !important;
+    -webkit-appearance: none !important;
+    -moz-appearance: none !important;
+    appearance: none !important;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='%23f8b400' stroke='%23f8b400' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M2 5l6 6 6-6'/%3e%3c/svg%3e") !important;
+    background-repeat: no-repeat !important;
+    background-position: right 0.75rem center !important;
+    background-size: 16px 12px !important;
+}
+
+/* Gaya saat dropdown difokuskan */
+.form-select:focus {
+    border-color: rgba(248, 180, 0, 0.4) !important;
+    box-shadow: 0 0 0 0.25rem rgba(248, 180, 0, 0.25) !important;
+    background-color: rgba(30, 30, 46, 0.9) !important;
+    color: #fff !important;
+}
+
+/* Gaya untuk option */
+.form-select option {
+    background-color: #1e1e2e !important;
+    color: rgba(255, 255, 255, 0.8) !important;
+    padding: 10px !important;
+}
+
+/* Gaya untuk option saat hover */
+.form-select option:hover {
+    background-color: #f8b400 !important;
+    color: #1e1e2e !important;
+}
